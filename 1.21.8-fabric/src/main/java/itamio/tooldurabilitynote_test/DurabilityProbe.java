@@ -36,19 +36,19 @@ public final class DurabilityProbe {
                 .filter(p -> p == targetPlayer).findFirst().orElse(null);
         if (player == null) { if (tick - startTick > 1200) emit(); return; }
         int t = tick - startTick;
-        if (t == 20) {
+        if (t == 5) {
             tool = new ItemStack(Items.IRON_PICKAXE);
             setRemaining(11);
             player.setItemSlot(EquipmentSlot.MAINHAND, tool);
             DurabilityRuntime.clearNotifications();
             System.out.println("[TDN_PROBE] step=equipped");
-        } else if (t == 40) {
+        } else if (t == 15) {
             setRemaining(9);
-        } else if (t == 60) {
+        } else if (t == 25) {
             setRemaining(3);
-        } else if (t == 80) {
+        } else if (t == 35) {
             setRemaining(1);
-        } else if (t >= 100) {
+        } else if (t >= 45) {
             emit();
         } else if (t > 1800) {
             emit();
