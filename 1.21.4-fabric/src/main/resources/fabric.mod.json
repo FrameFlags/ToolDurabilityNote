@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "tooldurabilitynote",
+  "version": "${version}",
+  "name": "Tool Durability Note",
+  "description": "Notifies u when ur tool about to break. Unofficial modern port by Itamio.",
+  "authors": ["Itamio"],
+  "contact": {"homepage": "https://github.com/FrameFlags/ToolDurabilityNote", "sources": "https://github.com/FrameFlags/ToolDurabilityNote", "issues": "https://github.com/FrameFlags/ToolDurabilityNote/issues"},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {"main": ["itamio.tooldurabilitynote.ToolDurabilityNoteMod"]},
+  "depends": {"fabricloader": ">=0.16.14", "fabric-api": "*", "minecraft": "~1.21.4", "java": ">=21"}
+}

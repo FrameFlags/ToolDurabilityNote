@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+displayTest="IGNORE_SERVER_VERSION"
+
+[[mods]]
+modId="tooldurabilitynote"
+version="1.0.0"
+displayName="Tool Durability Note"
+authors="Itamio"
+description="""
+Notifies u when ur tool about to break. Unofficial modern port by Itamio.
+"""
+
+[[dependencies.tooldurabilitynote]]
+modId="neoforge"
+mandatory=true
+versionRange="[1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tooldurabilitynote]]
+modId="minecraft"
+mandatory=true
+versionRange="[26.3,26.4)"
+ordering="NONE"
+side="BOTH"
